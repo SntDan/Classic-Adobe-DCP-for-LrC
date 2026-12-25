@@ -1,0 +1,25 @@
+# Locally built camera profiles & enhanced XMP profiles
+dist/
+*.dcp
+*.xmp
+*.zip
+
+# Local workspace, reports, and sample RAW/export files
+scratch/
+reports/
+samples/
+exports/
+*.CR3
+*.CR2
+*.DNG
+*.tif
+*.tiff
+
+# Python environments & caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+build/
