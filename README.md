@@ -32,9 +32,9 @@ Both pairs were shot by the author on a **Canon EOS R6 Mark II** and exported fr
 
 - **Sky and sea**: Default `Adobe Color` pushes the sky toward purple (`a* = +0.5`, hue `H = 270.8°`). With the classic profile, the sky shifts back to a cleaner blue (`a* = -5.1`, `H = 262.6°`) and sea chroma increases from `C* = 29.1` to `31.3`.
 
-![Sunset wall comparison](assets/compare_sunset_wall.jpg)
+![Sunrise wall comparison](assets/compare_sunrise_wall.jpg)
 
-- **Sunset stonework and twilight sky**: The sky shifts from purplish to deeper blue (`H: 267.6° → 263.5°`, `C*: 38.9 → 41.9`), while sunlit stone and foliage recover richer warm tones (stone `C*: 47.2 → 54.6`).
+- **Sunrise stonework and morning sky**: The sky shifts from purplish to deeper blue (`H: 267.6° → 263.5°`, `C*: 38.9 → 41.9`), while sunlit stone and foliage recover richer warm tones (stone `C*: 47.2 → 54.6`).
 
 ## Trade-off Under High-Saturation Artificial Lighting
 
@@ -98,7 +98,7 @@ All measurements below come from the **`Canon EOS R6 Mark II` + `Canon EOS 5D Ma
 ## License & Sample Attribution
 
 - **Source code**: **[MIT License](LICENSE)**.
-- **Comparison images** (`assets/compare_sky_sea.jpg`, `assets/compare_sunset_wall.jpg`): photographed and copyrighted by the author (`© SntDan`).
+- **Comparison images** (`assets/compare_sky_sea.jpg`, `assets/compare_sunrise_wall.jpg`): photographed and copyrighted by the author (`© SntDan`).
 
 ---
 
@@ -134,9 +134,9 @@ All measurements below come from the **`Canon EOS R6 Mark II` + `Canon EOS 5D Ma
 
 - **海面与天空**：默认 `Adobe Color` 下天空发灰偏紫（采样区域 `a* = +0.5`, 色相 `H = 270.8°`）；切换后转为更干净的蓝色（`a* = -5.1`, `H = 262.6°`），海水色度也从 `C* = 29.1` 回到 `31.3`。
 
-![日落石墙与天空对比](assets/compare_sunset_wall.jpg)
+![日出石墙与天空对比](assets/compare_sunrise_wall.jpg)
 
-- **日落石墙与暮色天空**：天空从偏紫变得更蓝更饱满（`H: 267.6° → 263.5°`, `C*: 38.9 → 41.9`），受光石墙与植物恢复了旧版 Adobe 常见的浓郁暖调（石墙 `C*: 47.2 → 54.6`）。
+- **日出石墙与清晨天空**：天空从偏紫变得更蓝更饱满（`H: 267.6° → 263.5°`, `C*: 38.9 → 41.9`），受光石墙与植物恢复了旧版 Adobe 常见的浓郁暖调（石墙 `C*: 47.2 → 54.6`）。
 
 ## 关于高饱和灯光的重要说明
 
@@ -200,4 +200,4 @@ python build_classic_dcp.py --camera "Nikon Z 8" --ref-camera "Nikon D800" --pre
 ## 许可与样片版权
 
 - **源代码**：基于 **[MIT License](LICENSE)** 发布。
-- **对比样片**（`assets/compare_sky_sea.jpg`、`assets/compare_sunset_wall.jpg`）：由作者本人拍摄并拥有版权（`© SntDan`）。
+- **对比样片**（`assets/compare_sky_sea.jpg`、`assets/compare_sunrise_wall.jpg`）：由作者本人拍摄并拥有版权（`© SntDan`）。
